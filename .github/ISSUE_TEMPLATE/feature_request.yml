@@ -1,0 +1,14 @@
+name: Feature request
+description: A guard, a channel, a dashboard view or a step you'd like
+labels: [enhancement]
+body:
+  - type: textarea
+    id: want
+    attributes:
+      label: What would you like
+    validations: { required: true }
+  - type: textarea
+    id: why
+    attributes:
+      label: Who are you reaching out to
+      description: The kind of business you sell to and how (email, DMs, calls). No real names please.

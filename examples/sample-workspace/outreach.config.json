@@ -1,0 +1,48 @@
+{
+  "you": {
+    "name": "Alex Rivera",
+    "business": "Rivera Studio",
+    "website": "https://riverastudio.example",
+    "what_you_do": "I set up websites, online booking and simple automations for local businesses, and cut short clips for creators."
+  },
+  "offer": {
+    "services": [
+      "Website with online booking",
+      "Booking reminders by text and email",
+      "Short clips from long videos"
+    ],
+    "free_offer": "a 1-minute demo built on their own site, or 3 free sample clips",
+    "proof": "A dental clinic I work with cut no-shows by about a third with booking reminders."
+  },
+  "targets": [
+    {
+      "segment": "Clinics, salons, gyms and studios in Austin with 30+ Google reviews",
+      "where_to_look": "Google Maps, their own websites",
+      "angle": "No online booking or no reminders -> booking page + reminders",
+      "size_check": false
+    },
+    {
+      "segment": "Law and accounting firms in Austin",
+      "where_to_look": "Firm websites, Google Maps",
+      "angle": "How they track client work and deadlines -> one tracker with automatic reminders",
+      "size_check": true
+    },
+    {
+      "segment": "YouTube creators and podcasters with 10k-200k subscribers who sell a course or coaching",
+      "where_to_look": "YouTube, the email in their channel's About page",
+      "angle": "Strong long videos, weak Shorts -> clips",
+      "size_check": false
+    }
+  ],
+  "signature": {
+    "sign_off": "Thanks,",
+    "name": "Alex Rivera",
+    "link_text": "riverastudio.example",
+    "link_url": "https://riverastudio.example",
+    "postal_address": ""
+  },
+  "mode": "draft",
+  "size_check": {
+    "enabled": true
+  }
+}

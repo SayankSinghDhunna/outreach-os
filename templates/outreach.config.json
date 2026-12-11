@@ -1,0 +1,86 @@
+{
+  "you": {
+    "name": "Your Name",
+    "business": "Your Business",
+    "website": "https://example.com",
+    "what_you_do": "One sentence on what you do and for whom."
+  },
+  "offer": {
+    "services": ["Service one", "Service two"],
+    "free_offer": "A small free thing you can do for them, e.g. a 1-minute demo or 3 sample clips",
+    "proof": "One line of proof, e.g. a past result. Leave empty if you have none yet."
+  },
+  "targets": [
+    {
+      "segment": "Who to look for, e.g. dental clinics in Austin with 30+ Google reviews",
+      "where_to_look": "Where to find them, e.g. Google Maps, their own websites",
+      "angle": "What to notice and pitch, e.g. no online booking -> booking page + reminders",
+      "size_check": false
+    }
+  ],
+  "signature": {
+    "sign_off": "Thanks,",
+    "name": "Your Name",
+    "link_text": "example.com",
+    "link_url": "https://example.com",
+    "postal_address": ""
+  },
+  "opt_out_line": "If this isn't useful, just reply \"no thanks\" and I won't email again.",
+  "mode": "draft",
+  "limits": {
+    "new_leads_per_day": 10,
+    "cold_emails_per_day": 10,
+    "follow_ups": 2,
+    "follow_up_after_days": [4, 10],
+    "calls_per_day": 15
+  },
+  "rules": {
+    "public_business_contacts_only": true,
+    "never_guess_emails": true,
+    "min_sentences": 2,
+    "max_sentences": 6,
+    "never_mention": [],
+    "banned_characters": ["—", "–"],
+    "banned_phrases": [
+      "I hope this email finds you well",
+      "I hope you're doing well",
+      "quick question",
+      "touching base",
+      "circling back",
+      "just following up",
+      "act now",
+      "limited time",
+      "100% free",
+      "guaranteed",
+      "no obligation",
+      "click here",
+      "dear sir/madam",
+      "synergy",
+      "game-changer",
+      "revolutionize",
+      "leverage",
+      "unlock",
+      "elevate"
+    ]
+  },
+  "size_check": {
+    "enabled": false,
+    "min_signs": 2,
+    "signs": [
+      "2+ partners or a team page",
+      "more than one office",
+      "30+ Google reviews or 8+ years in business",
+      "a high-volume service (e.g. tax filing, property, family law)",
+      "an active enquiry channel (form, chat button, booking page)"
+    ],
+    "skip": "Solo practices with a template site, a brand-new practice, or almost no reviews."
+  },
+  "channels": {
+    "email": true,
+    "dm_todo": true,
+    "calls": true
+  },
+  "tracker": {
+    "port": 8765
+  }
+}

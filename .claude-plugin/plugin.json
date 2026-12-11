@@ -1,0 +1,10 @@
+{
+  "name": "outreach-os",
+  "description": "Client outreach on autopilot, on your Claude subscription: finds leads, writes personal cold emails into Gmail drafts, follows up, and keeps a local dashboard. Safe by default.",
+  "version": "0.1.0",
+  "author": { "name": "Sayank Singh Dhunna", "url": "https://github.com/SayankSinghDhunna" },
+  "homepage": "https://github.com/SayankSinghDhunna/outreach-os",
+  "repository": "https://github.com/SayankSinghDhunna/outreach-os",
+  "license": "MIT",
+  "keywords": ["outreach", "crm", "cold-email", "gmail", "lead-generation", "automation", "sales"]
+}

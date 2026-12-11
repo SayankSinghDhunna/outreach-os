@@ -1,0 +1,16 @@
+{
+  "name": "outreach-os",
+  "owner": { "name": "Sayank Singh Dhunna", "url": "https://github.com/SayankSinghDhunna" },
+  "metadata": { "description": "Marketplace hosting the Outreach OS plugin." },
+  "plugins": [
+    {
+      "name": "outreach-os",
+      "description": "Client outreach on autopilot, on your Claude subscription: finds leads, writes personal cold emails into Gmail drafts, follows up, and keeps a local dashboard. Safe by default.",
+      "version": "0.1.0",
+      "author": { "name": "Sayank Singh Dhunna", "url": "https://github.com/SayankSinghDhunna" },
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/SayankSinghDhunna/outreach-os"
+    }
+  ]
+}
