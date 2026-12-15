@@ -9,7 +9,7 @@ Gmail for replies, writes the follow-ups that are due, finds new leads that fit 
 personal email, and puts it in your Gmail drafts. You read, tweak and press Send. A local dashboard shows the whole
 pipeline. Safe by default: nothing is sent until you switch that on yourself.
 
-![The Outreach OS dashboard, with made-up sample data](assets/dashboard.png)
+![The Outreach OS dashboard with made-up sample data: sidebar pages, stat tiles, contacts per day, today's queue, funnel and replies](assets/dashboard.png)
 
 ## The problem
 
@@ -33,8 +33,10 @@ sync Gmail  ->  follow-ups  ->  find leads  ->  write  ->  draft (or send)  ->  
 4. **Write.** 2-4 sentences: one real thing it noticed about them, what you'd do about it, your free offer, one easy
    question. Then your opt-out line and your signature.
 5. **Draft or send.** Every email goes through a check first (below). In draft mode it lands in Gmail drafts.
-6. **Dashboard.** `dashboard.html` is rebuilt from your CSVs: what's due today, drafts waiting for you, DMs to send
-   by hand, calls to make, the funnel and every lead.
+6. **Dashboard.** `dashboard.html` is rebuilt from your CSVs. It's a small local app with a sidebar: Dashboard
+   (numbers, charts and what needs you today), Needs reply, Follow-ups due, Calls, Contacts, Sent emails, Batches
+   (every run, what's queued, and a planner that writes a brief for Claude) and Email writing (your sequence, checks,
+   angles and signature). "Blur names" hides names, emails and messages so you can share a screenshot.
 
 Run it by hand with `/outreach-os:run`, or let it run every weekday morning (`/outreach-os:schedule`).
 
@@ -103,14 +105,14 @@ Needs Python 3.9+ (already on macOS and most Linux machines). No other dependenc
 |---|---|
 | `/outreach-os:setup [folder] [--sample]` | Makes your workspace and fills in `outreach.config.json` with you |
 | `/outreach-os:run` | The daily routine: sync, follow-ups, new leads, emails, dashboard |
-| `/outreach-os:tracker` | Opens the dashboard with editing on: mark DMs sent, log calls, change a status, add notes |
+| `/outreach-os:tracker` | Opens the dashboard with editing on: mark DMs sent, log calls, change a status, add notes (127.0.0.1 only) |
 | `/outreach-os:status` | Today's numbers, the mode, and anything wrong with your settings |
 | `/outreach-os:schedule` | Runs it every weekday morning ([recipe](docs/schedule.md)) |
 
 You can also just ask: *"find me 10 dental clinics in Austin and draft them emails"*, *"who replied this week?"*,
 *"mark Ledgerline as a client"*.
 
-![Pipeline charts](assets/pipeline.png)
+![Dashboard charts: contacts per day by channel, today's queue, funnel, replies over time, categories and stages](assets/pipeline.png)
 
 ## Your settings
 
@@ -175,10 +177,10 @@ claude --plugin-dir .                      # try your changes in Claude Code
 ## Part of a family
 
 Outreach OS sits next to [Venture OS](https://github.com/SayankSinghDhunna/venture-os) (run many projects
-through many Claude chats without losing track) and Clip OS (long videos in, captioned reels out). All three run on
+through many Claude chats without losing track) and [Clip OS](https://github.com/SayankSinghDhunna/clip-os) (long videos in, captioned reels out). All three run on
 your own Claude subscription.
 
-Want this set up and tuned for your business? [Get in touch](https://github.com/SayankSinghDhunna).
+Want this set up and tuned for your business? [Get in touch](https://sayanksinghdhunna.com).
 
 ## License
 

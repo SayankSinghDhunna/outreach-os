@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- New dashboard: an app-style page with a sidebar (Dashboard, Needs reply, Follow-ups due, Calls, Contacts, Sent
+  emails, Batches, Email writing), count badges, six stat tiles, a Today queue, a batch planner that copies a brief for
+  Claude, and a "Blur names" button for screenshots. Still one local file, no web fonts or scripts from the internet.
+- Sample workspace: replies dated after the email, five more made-up leads ready for a first email.
+
 ## 0.1.0 · 2026-12-11
 
 First public release.

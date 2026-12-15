@@ -275,6 +275,20 @@ class TestTrackerAndDashboard(Base):
         self.assertNotIn("fonts.googleapis", html)
         self.assertNotIn("</script><", html.split("const DATA")[1][:200])
 
+    def test_dashboard_builds_from_sample(self):
+        ws = make_sample.build(os.path.join(self.ws, "sample"))
+        with open(dashboard.build(ws), encoding="utf-8") as f:
+            html = f.read()
+        data = json.loads(html.split("const DATA = ", 1)[1].split(";\nconst CFG", 1)[0])
+        self.assertEqual(len(data["leads"]), len(oos.load(ws, "leads")[1]))
+        self.assertEqual(data["cfg"]["business"], "Rivera Studio")
+        self.assertEqual(data["cfg"]["mode"], "draft")
+        for page in ("dashboard", "reply", "followups", "calls", "contacts", "emails", "batches", "writing"):
+            self.assertIn(f"V.{page} =", html)
+        for needle in ("Blur names", "Open Gmail", "Refresh", "Read-only copy"):
+            self.assertIn(needle, html)
+        self.assertNotRegex(html, r"https?://(?!mail\.google\.com|www\.w3\.org)[a-z0-9.-]+\.(com|net|org|io)/[^\"']*\.(js|css|woff2?)")
+
     def test_tracker_dm_sent_and_do_not_contact(self):
         ws = make_sample.build(os.path.join(self.ws, "sample"))
         _, dms = oos.load(ws, "dms")

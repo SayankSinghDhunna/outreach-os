@@ -84,6 +84,11 @@ LEADS = [
     ("Kestrel Martial Arts", "local business", "gym", "phone / walk-in", "+1 512-555-0194", 3, "Trial classes booked by phone"),
     ("Cedar & Stone Builders", "local business", "trades", "phone / walk-in", "+1 512-555-0197", 2, "Quote requests by phone only"),
     ("Velvet Fern Nails", "local business", "salon", "phone / walk-in", "+1 512-555-0102", 3, "Instagram busy, no booking link"),
+    ("Harvest Table Bistro", "local business", "restaurant", "email", "hello@harvesttable.example", 4, "Menu is a PDF; no online ordering"),
+    ("Northside Smiles Dental", "local business", "dental clinic", "email", "front@northsidesmiles.example", 5, "Online form, but no confirmation or reminders"),
+    ("Lumen Physical Therapy", "local business", "clinic", "email", "care@lumenpt.example", 4, "Two locations, booking by phone only"),
+    ("Coach Nadia Talks Money", "creator", "finance", "email", "team@coachnadia.example", 4, "80k subs, sells a course, no Shorts"),
+    ("Brick & Ledger CPAs", "local business", "accounting firm", "email", "office@brickledger.example", 4, "Three partners; document requests go by email"),
     ("Moonbeam Music School", "local business", "school", "phone / walk-in", "+1 512-555-0107", 3, "Trial lessons booked by phone"),
 ]
 
@@ -182,7 +187,8 @@ def build(ws=None):
         e = by_name.get(name)
         if e:
             st = e["status"]
-            row["status"] = {"replied": f"replied {e['sent_on']}", "draft": f"email drafted {e['date_drafted']}",
+            reply_day = (t - timedelta(days=max(0, next(x[1] for x in EMAILS if x[0] == name) - 2))).isoformat()
+            row["status"] = {"replied": f"replied {reply_day}", "draft": f"email drafted {e['date_drafted']}",
                              "bounced": "bounced", "do not contact": "do not contact",
                              "closed - no reply": "closed - no reply"}.get(st, f"email sent {e['sent_on']}")
             row["last_contact"] = e["sent_on"]
